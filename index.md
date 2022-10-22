@@ -41,11 +41,11 @@ You can contact me by email *teemu.vahtola@helsinki.fi*
 <!--- <a href="https://courses.helsinki.fi/en/kik-lg208/130394640" target="_blank">Programming for Linguists</a>, spring 2018 --->
 
 
-## Projects
+<!--- ## Projects --->
 
-<a href="https://github.com/teemuvh/corpus-conversion" target="_blank">Conversion tool</a> for converting .xml-files to .vrt (VeRticalized Text) format
+<!--- <a href="https://github.com/teemuvh/corpus-conversion" target="_blank">Conversion tool</a> for converting .xml-files to .vrt (VeRticalized Text) format
 for importing into <a href="https://korp.csc.fi" target="_blank">Korp concordance search tool</a>. Done as a research assistant in the University of Helsinki for
-<a href="https://blogs.helsinki.fi/mara-project/" target="_blank">The Mara Project</a> in 2019.  
+<a href="https://blogs.helsinki.fi/mara-project/" target="_blank">The Mara Project</a> in 2019.  --->
 
-<a href="https://teemuvh.github.io/cmdline_course.html" target="_blank">Command line tutorial</a> for complete beginners. Done as a part of the University of Helsinki
-course <a href="https://courses.helsinki.fi/fi/KIK-LG219/129824412" target="_blank">Command Line Tools for Linguists</a> in 2019.
+<!--- <a href="https://teemuvh.github.io/cmdline_course.html" target="_blank">Command line tutorial</a> for complete beginners. Done as a part of the University of Helsinki
+course <a href="https://courses.helsinki.fi/fi/KIK-LG219/129824412" target="_blank">Command Line Tools for Linguists</a> in 2019. --->
