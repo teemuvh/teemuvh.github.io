@@ -21,7 +21,7 @@ distributional semantics and applications such as Machine Translation.
 
 You can contact me by email *teemu.vahtola@helsinki.fi*  
 
-## Some courses I have taken
+<!--- ## Some courses I have taken --->
 
 <!--- <a href="https://courses.helsinki.fi/en/lda-t3114/130806755" target="_blank">Introduction to Deep Learning</a>, spring 2020 --->
 <!--- <a href="https://courses.helsinki.fi/en/lda-t3115/130806390" target="_blank">Natural Language Understanding and Representation Learning</a>, spring 2020 --->
