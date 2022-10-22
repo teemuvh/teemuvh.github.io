@@ -9,9 +9,8 @@ My thesis focuses on the vector-based representations of paraphrastic sentences,
 meaning but are realised in a different way. More specifically, I focus on the tasks of paraphrase detection and
 paraphrase generation.
 
-I am especially interested in different questions related to computational semantics, and its applications.
-
-Find my CV here: <a href="https://www.overleaf.com/read/ntptwdxnbnyf" target="_blank">here</a>
+I am especially interested in different questions related to computational semantics, 
+distributional semantics and applications such as Machine Translation.
 
 ## Contact
 
