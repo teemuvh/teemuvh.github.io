@@ -2,15 +2,19 @@
 layout: default
 ---
 
-## Introduction
+## About Me
 
-I am a PhD student in the NLP group at the University of Helsinki, supervised by Mathias Creutz and Jörg Tiedemann.
+I am a PhD student in the NLP group at <a href="https://www.helsinki.fi/en" target="_blank">"University of Helsinki</a>, supervised by Mathias Creutz and Jörg Tiedemann.
 My thesis focuses on the vector-based representations of paraphrastic sentences, i.e., sentences that carry a similar
 meaning but are realised in a different way. More specifically, I focus on the tasks of paraphrase detection and
 paraphrase generation.
 
 I am especially interested in different questions related to computational semantics, 
 distributional semantics and applications such as Machine Translation.
+
+## Publications
+
+MA Thesis: 
 
 ## Contact
 
