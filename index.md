@@ -4,10 +4,12 @@ layout: default
 
 ## Introduction
 
-I am a Language Technology MA student in the University of Helsinki. I am currently working
-on my master's thesis about context aware neural machine translation. I am constantly
-learning, and looking for more exciting projects in the field of language technology
-and natural language processing.  
+I am a PhD student in the NLP group at the University of Helsinki, supervised by Mathias Creutz and Jörg Tiedemann.
+My thesis focuses on the vector-based representations of paraphrastic sentences, i.e., sentences that carry a similar
+meaning but are realised in a different way. More specifically, I focus on the tasks of paraphrase detection and
+paraphrase generation.
+
+I am especially interested in different questions related to computational semantics, and its applications.
 
 Find my CV here: <a href="https://www.overleaf.com/read/ntptwdxnbnyf" target="_blank">here</a>
 
