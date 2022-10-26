@@ -15,9 +15,9 @@ distributional semantics and applications such as Machine Translation.
 
 ## Resume
 
-Current&nbsp;&nbsp;&nbsp;&nbsp;PhD Student, Language Technology, University of Helsinki.
-2020&nbsp;&nbsp;&nbsp;&nbsp; Master of Arts, Language Technology, University of Helsinki.
-2019&nbsp;&nbsp;&nbsp;&nbsp; Bachelor of Arts, African Studies, University of Helsinki.
+* Current&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PhD Student, Language Technology, University of Helsinki.
+* 2020&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Master of Arts, Language Technology, University of Helsinki.
+* 2019&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bachelor of Arts, African Studies, University of Helsinki.
 
 ## Publications
 
