@@ -15,8 +15,14 @@ distributional semantics and applications such as Machine Translation.
 
 ## Publications
 
-__Teemu Vahtola__, Eetu Sjöblom, Jörg Tiedemann, and Mathias Creutz. <a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> Modeling Noise in Paraphrase Detection</a>
-In Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)
+3. Teemu Vahtola, Eetu Sjöblom, Jörg Tiedemann, and Mathias Creutz. <a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> 
+Modeling Noise in Paraphrase Detection</a>. In Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022).
+
+2. Teemu Vahtola, Mathias Creutz, Eetu Sjöblom, and Sami Itkonen. <a href="https://researchportal.helsinki.fi/en/publications/coping-with-noisy-training-data-labels-in-paraphrase-detection" target="_blank"> 
+Coping with Noisy Training Data Labels in Paraphrase Detection</a>. In Proceedings of the 2021 EMNLP Workshop W-NUT : The Seventh Workshop on Noisy User-generated Text.
+
+1. Eetu Sjöblom, Mathias Creutz, Teemu Vahtola. <a href="https://researchportal.helsinki.fi/en/publications/grammatical-error-generation-based-on-translated-fragments" target="_blank"> 
+Grammatical Error Generation Based on Translated Fragments</a>. In Proceedings of the 23rd Nordic Conference on Computational Linguistics (NoDaLiDa) 2021.
 
 ## Contact
 
