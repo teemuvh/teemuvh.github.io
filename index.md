@@ -15,7 +15,7 @@ distributional semantics and applications such as Machine Translation.
 
 ## Publications
 
-*Coming soon...*
+<a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> Modeling Noise in Paraphrase Detection</a>
 
 ## Contact
 
