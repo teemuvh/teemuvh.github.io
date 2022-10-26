@@ -15,7 +15,8 @@ distributional semantics and applications such as Machine Translation.
 
 ## Publications
 
-<a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> Modeling Noise in Paraphrase Detection</a>
+Teemu Vahtola, Eetu Sjöblom, Jörg Tiedemann, and Mathias Creutz. <a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> Modeling Noise in Paraphrase Detection</a>
+In Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)
 
 ## Contact
 
