@@ -15,8 +15,8 @@ distributional semantics and applications such as Machine Translation.
 
 ## Education
 
-* Current: PhD Student, Language Technology, University of Helsinki.
-* 2023\: Visiting PhD student, Language Technology Lab, University of Cambridge
+* Current: PhD Student, Language Technology Group, University of Helsinki.
+* 2023\: Visiting PhD student, Language Technology Lab, University of Cambridge.
 * 2020\: MA, Language Technology, University of Helsinki.
 * 2019\: BA, African Studies, University of Helsinki.
 
