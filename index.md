@@ -21,7 +21,7 @@ distributional semantics and applications such as Machine Translation.
 
 ## Publications
 
-* Teemu Vahtola, Mathias Creutz, Jörg Tiedemann. <a href="https://aclanthology.org/2022.blackboxnlp-1.20/" target="_blank"
+* Teemu Vahtola, Mathias Creutz, Jörg Tiedemann. <a href="https://aclanthology.org/2022.blackboxnlp-1.20/" target="_blank">
 It Is Not Easy To Detect Paraphrases: Analysing Semantic Similarity With Antonyms and Negation Using the New SemAntoNeg Benchmark</a>. In Proceedings of the Fifth BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP. 2022.
 
 * Teemu Vahtola, Eetu Sjöblom, Jörg Tiedemann, and Mathias Creutz. <a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> 
