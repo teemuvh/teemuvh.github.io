@@ -13,13 +13,16 @@ paraphrase generation for promoting variation in generated sequences.
 I am especially interested in questions related to computational semantics, 
 distributional semantics and applications such as Machine Translation.
 
-## Resume
+## Education
 
 * Current: PhD Student, Language Technology, University of Helsinki.
 * 2020\: MA, Language Technology, University of Helsinki.
 * 2019\: BA, African Studies, University of Helsinki.
 
 ## Publications
+
+* Teemu Vahtola, Mathias Creutz, Jörg Tiedemann. <a href="https://aclanthology.org/2022.blackboxnlp-1.20/" target="_blank"
+It Is Not Easy To Detect Paraphrases: Analysing Semantic Similarity With Antonyms and Negation Using the New SemAntoNeg Benchmark</a>. In Proceedings of the Fifth BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP. 2022.
 
 * Teemu Vahtola, Eetu Sjöblom, Jörg Tiedemann, and Mathias Creutz. <a href="https://researchportal.helsinki.fi/en/publications/modeling-noise-in-paraphrase-detection" target="_blank"> 
 Modeling Noise in Paraphrase Detection</a>. In Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022).
