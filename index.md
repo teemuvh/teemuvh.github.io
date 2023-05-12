@@ -7,8 +7,8 @@ layout: default
 I am a PhD student in the <a href="https://blogs.helsinki.fi/language-technology/" target="_blank">NLP research group</a> 
 at <a href="https://www.helsinki.fi/en" target="_blank">University of Helsinki</a>, supervised by Mathias Creutz and Jörg Tiedemann.
 My thesis focuses on the vector-based representations of paraphrastic sentences, i.e., sentences that carry a similar
-meaning but are realised in a different way. More specifically, I focus on the tasks of paraphrase detection and
-paraphrase generation.
+meaning but are realised in different surface forms. More specifically, I focus on the tasks of paraphrase detection in noisy training data conditions and
+paraphrase generation for promoting variation in generated sequences.
 
 I am especially interested in questions related to computational semantics, 
 distributional semantics and applications such as Machine Translation.
