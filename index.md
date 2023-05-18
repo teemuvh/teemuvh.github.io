@@ -34,6 +34,10 @@ Coping with Noisy Training Data Labels in Paraphrase Detection</a>. In Proceedin
 * Eetu Sjöblom, Mathias Creutz, Teemu Vahtola. <a href="https://researchportal.helsinki.fi/en/publications/grammatical-error-generation-based-on-translated-fragments" target="_blank"> 
 Grammatical Error Generation Based on Translated Fragments</a>. In Proceedings of the 23rd Nordic Conference on Computational Linguistics (NoDaLiDa) 2021.
 
+## Talks
+
+* Probing Language Models for Paraphrastic Representations of Negation and Antonymy, Cambridge Language Technology Lab, Cambridge. 2023.
+
 ## Contact
 
 You can contact me by email *teemu.vahtola@helsinki.fi*  
