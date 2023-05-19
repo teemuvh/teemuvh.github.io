@@ -38,6 +38,10 @@ Grammatical Error Generation Based on Translated Fragments</a>. In Proceedings o
 
 * Probing Language Models for Paraphrastic Representations of Negation and Antonymy, Cambridge Language Technology Lab, Cambridge. 2023.
 
+## Courses
+
+* Lisbon Machine Learning Summer School. 2021. Online.
+
 ## Contact
 
 You can contact me by email *teemu.vahtola@helsinki.fi*  
