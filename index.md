@@ -36,7 +36,7 @@ Grammatical Error Generation Based on Translated Fragments</a>. In Proceedings o
 
 ## Talks
 
-* Probing Language Models for Paraphrastic Representations of Negation and Antonymy, Cambridge Language Technology Lab, Cambridge. 2023.
+* Probing Language Models for Paraphrastic Representations of Negation and Antonymy, Cambridge Language Technology Lab, Cambridge. 18.05.2023.
 
 ## Courses
 
