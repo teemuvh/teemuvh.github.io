@@ -10,7 +10,7 @@ working on the <a href="https://blogs.helsinki.fi/rebel-project/" target="_blank
 which combines neural language modeling with cultural context to study implicit meaning in texts.
 
 My research focuses on representation learning for implicit meaning and on semantic similarity tasks.
-I am also interested in multimodal NLP.
+I am also interested in multimodal NLP, NLP for Social Sciences, and low-resource NLP.
 
 I completed my PhD in Language Technology at the University of Helsinki in 2026, supervised by Mathias Creutz and Jörg Tiedemann.
 My thesis, <a href="http://hdl.handle.net/10138/629480" target="_blank">Approaches to Paraphrase Detection under Label Noise and to Controlled Paraphrase Generation</a>,
